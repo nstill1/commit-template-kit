@@ -1,0 +1,14 @@
+# Commit subject: type(scope): short summary
+# Example: feat(cli): add template flag
+#
+# Types: feat fix docs test refactor chore build ci perf
+# Scopes: cli hooks config docs tests
+#
+# Why is this change needed?
+#
+#
+# How was it tested?
+#
+#
+# Notes for reviewers:
+#

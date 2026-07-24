@@ -1,0 +1,14 @@
+# Scopes accepted by validate-commit.sh.
+allowed:
+  - cli
+  - hooks
+  - config
+  - docs
+  - tests
+
+hints:
+  cli: install and validator command flags
+  hooks: commit-msg hook wiring
+  config: template and scope configuration
+  docs: README and usage notes
+  tests: shell test coverage

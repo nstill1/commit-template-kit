@@ -39,6 +39,8 @@ check_ok "fix scope" "fix(config): read allowed list"
 check_fail "missing scope" "feat: add template flag"
 check_fail "unknown scope" "feat(web): add page"
 check_fail "long subject" "feat(cli): add a very long summary that keeps going past the seventy two character limit"
+check_fail "empty message" ""
+check_fail "comment only" "# note"
 
 if (( failures > 0 )); then
   printf '%d test(s) failed\n' "$failures" >&2
